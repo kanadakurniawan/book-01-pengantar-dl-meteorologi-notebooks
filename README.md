@@ -8,6 +8,8 @@ Naskah lengkap buku tidak dipublikasikan di repositori ini. Repositori ini hanya
 bagian praktik: 10 notebook bab, data yang dipakai notebook, dan skrip untuk mengunduh ulang
 data mentah.
 
+Repositori ini diperbarui otomatis dari repositori kerja buku melalui GitHub Actions.
+
 ## Notebook
 
 | Bab | Notebook | Buka di Colab |
