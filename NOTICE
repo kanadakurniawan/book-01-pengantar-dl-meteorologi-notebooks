@@ -1,0 +1,45 @@
+Atribusi dan Lisensi Data
+=========================
+
+Data di repositori ini adalah subset yang dipakai langsung oleh notebook buku
+"Pengantar Deep Learning untuk Meteorologi". Data tetap milik penyedia masing-masing dan
+tidak dilisensikan ulang di bawah lisensi kode atau buku.
+
+Sumber data:
+
+1. UNESCO/IOC Sea Level Station Monitoring Facility
+   - Stasiun: Cilacap (`cili`).
+   - Berkas: `data/bab-08-pasang-surut/raw/cili_30d.csv`,
+     `data/bab-08-pasang-surut/raw/cili_1y_hourly_real.csv`.
+   - Lisensi: CC BY-NC 4.0 (non-komersial). Turunan tetap non-komersial.
+   - Berkas `cili_1y_hourly_real.csv` adalah derivasi harmonik dari observasi IOC, bukan
+     pengukuran langsung.
+   - Atribusi: "IOC Sea Level Station Monitoring Facility".
+
+2. PSMSL (Permanent Service for Mean Sea Level)
+   - Berkas: `data/bab-08-pasang-surut/raw/cilacap_psmsl_rlr_monthly.rlrdata`.
+   - Format RLR; sitasi: Holgate, S. J. (2013), Journal of Coastal Research, 29(3).
+
+3. Data sintetik Bab 8
+   - Berkas: `data/bab-08-pasang-surut/sample/cili_1y_hourly.csv`.
+   - Dibuat oleh `scripts/generate_sample.py`; bukan observasi.
+
+4. Copernicus Climate Data Store (ERA5/ERA5-Land)
+   - Berkas: `data/bab-09-curah-hujan/era5/`.
+   - Lisensi: Copernicus Licence; atribusi "Copernicus Climate Change Service (C3S)".
+
+5. NOAA GHCN-Daily (NCEI)
+   - Berkas: `data/bab-09-curah-hujan/raw/ghcn_*_daily.csv`.
+   - Akses publik; atribusi NOAA National Centers for Environmental Information.
+
+6. CHIRPS (Climate Hazards Center, UC Santa Barbara)
+   - Berkas: `data/bab-09-curah-hujan/raw/chirps_*_daily.csv`.
+   - Atribusi Climate Hazards Center, UC Santa Barbara.
+
+7. Indeks iklim
+   - ONI: NOAA Climate Prediction Center.
+   - MEI.v2: NOAA Physical Sciences Laboratory.
+   - RMM: Australian Bureau of Meteorology.
+
+Nama institusi disebutkan untuk atribusi data dan tidak menyiratkan endorsemen terhadap buku,
+penulis, atau penerbit.

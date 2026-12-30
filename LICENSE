@@ -1,0 +1,33 @@
+Lisensi Penggunaan Kode dan Notebook
+====================================
+
+Hak cipta (c) 2026 Kanada Kurniawan, S.Kom., M.T. dan Dr. Ir. Dedy Suryadi, ST, MT.
+Seluruh hak yang tidak dinyatakan secara tegas dalam lisensi ini dilindungi.
+
+Kode, notebook, dan skrip di repositori ini merupakan bagian pendamping buku berbayar
+"Pengantar Deep Learning untuk Meteorologi" yang diterbitkan oleh CV Bravo Press Indonesia.
+
+Yang diizinkan tanpa izin tertulis terpisah:
+
+1. Menjalankan, menyalin, dan memodifikasi kode serta notebook untuk penggunaan pribadi,
+   pembelajaran, atau penelitian non-komersial.
+2. Mengutip potongan kode atau notebook dalam karya ilmiah, artikel, atau materi ajar
+   dengan atribusi yang jelas kepada penulis dan buku asal.
+3. Membagikan tautan ke repositori ini.
+
+Yang dilarang tanpa izin tertulis dari penulis atau penerbit:
+
+1. Menjual, menyewakan, atau memakai kode, notebook, atau data untuk produk atau jasa komersial.
+2. Mendistribusikan ulang kode atau notebook secara utuh atau sebagai karya turunan yang
+   menggantikan repositori ini.
+3. Menghapus atau mengubah pemberitahuan hak cipta, lisensi, dan atribusi.
+4. Mengklaim kode atau notebook sebagai karya sendiri.
+
+Data pihak ketiga di folder `data/` memiliki lisensi masing-masing penyedia. Lisensi data
+tidak berubah karena lisensi ini. Baca `NOTICE` dan `data/README.md` sebelum memakai data.
+
+Perangkat lunak dan notebook disediakan "sebagaimana adanya", tanpa jaminan apa pun, baik
+tersurat maupun tersirat. Penulis dan penerbit tidak bertanggung jawab atas kerugian yang
+timbul dari penggunaan kode, notebook, atau data.
+
+Untuk izin di luar ketentuan ini, hubungi penulis atau CV Bravo Press Indonesia.

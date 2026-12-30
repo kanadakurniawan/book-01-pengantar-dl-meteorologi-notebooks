@@ -1,0 +1,16 @@
+# Dependensi notebook buku Pengantar Deep Learning untuk Meteorologi
+# Versi minimum. Pin versi final setelah eksekusi Colab Tahap 3.
+#
+# Acuan lokal 18 Nov 2026 (bukan runtime Colab):
+#   Python 3.12.10, NumPy 2.5.2, pandas 3.0.5, scikit-learn 1.9.1,
+#   matplotlib 3.11.1, xarray 2026.7.0, netCDF4 1.7.4.
+#   TensorFlow lokal tidak dapat diimpor karena kebijakan mesin; versi Colab
+#   dicatat di build/notebook-runs/reference-versions.txt pada Tahap 3.
+
+tensorflow>=2.15,<3
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.7
+scikit-learn>=1.3
+xarray>=2023.1
+netCDF4>=1.6
