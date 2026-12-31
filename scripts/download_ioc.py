@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unduh data pasang surut dari sumber terbuka untuk studi kasus Bab 8.
+Unduh data pasang surut dari sumber terbuka untuk contoh penerapan Bab 8.
 
 Sumber yang didukung:
   - ioc     : UNESCO/IOC Sea Level Station Monitoring Facility (real-time, max 30 hari/request)

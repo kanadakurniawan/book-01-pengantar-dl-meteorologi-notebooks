@@ -21,8 +21,8 @@ Repositori ini diperbarui otomatis dari repositori kerja buku melalui GitHub Act
 | 5 | `notebooks/ch-05-04_metrik_walkforward.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-05-04_metrik_walkforward.ipynb) |
 | 6 | `notebooks/ch-06-05_persiapan_data.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-06-05_persiapan_data.ipynb) |
 | 7 | `notebooks/ch-07-06_lstm_gru.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-07-06_lstm_gru.ipynb) |
-| 8 | `notebooks/ch-08-07_studi_kasus_pasang_surut.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-08-07_studi_kasus_pasang_surut.ipynb) |
-| 9 | `notebooks/ch-09-08_studi_kasus_curah_hujan_terbuka.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-09-08_studi_kasus_curah_hujan_terbuka.ipynb) |
+| 8 | `notebooks/ch-08-07_prediksi_pasang_surut.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-08-07_prediksi_pasang_surut.ipynb) |
+| 9 | `notebooks/ch-09-08_prediksi_curah_hujan_terbuka.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-09-08_prediksi_curah_hujan_terbuka.ipynb) |
 | 10 | `notebooks/ch-10-09_operasional_arah_riset.ipynb` | [Open in Colab](https://colab.research.google.com/github/kanadakurniawan/book-01-pengantar-dl-meteorologi-notebooks/blob/main/notebooks/ch-10-09_operasional_arah_riset.ipynb) |
 
 Semua notebook memakai sel setup yang sama. Jika dibuka lewat Google Colab tanpa clone repo,
